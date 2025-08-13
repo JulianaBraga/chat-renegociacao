@@ -17,7 +17,7 @@
 2. Enviar qualquer CPF que caíra no fluxo de mock como elegível e o fluxo seguirá
 
 ### Dashboard de métricas
-- https://lookerstudio.google.com/s/kWLU8M2RJ3M
+- https://lookerstudio.google.com/s/hmsntk2czcs
 
 ### Estrutura de pastas (resumo)
 - `chat_renegociacao/`
